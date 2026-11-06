@@ -1,0 +1,17 @@
+
+joblib==1.4.2
+matplotlib==3.10.0
+numpy==1.26.3
+pandas==2.2.3
+scikit-learn==1.6.0
+scipy==1.14.1
+ipykernel==6.29.5
+
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1+cu124
+--extra-index-url https://download.pytorch.org/whl/cu124
+torchaudio==2.5.1+cu124
+--extra-index-url https://download.pytorch.org/whl/cu124
+torchvision==0.20.1+cu124
+
+
